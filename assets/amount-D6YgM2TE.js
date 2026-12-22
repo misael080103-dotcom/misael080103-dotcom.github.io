@@ -1,0 +1,1 @@
+import{Ki as e,ni as t,sr as n}from"./index-DLmDthsq.js";var r=e();function i({value:e,className:i}){return(0,r.jsx)(`span`,{className:n(`money`,e>0n&&`text-good`,i),children:t(e)})}export{i as t};
