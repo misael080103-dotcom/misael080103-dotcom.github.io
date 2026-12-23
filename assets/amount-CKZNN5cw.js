@@ -1,0 +1,1 @@
+import{$i as e,ci as t,dr as n}from"./index-Cz-Yq8Nb.js";var r=e();function i({value:e,className:i}){return(0,r.jsx)(`span`,{className:n(`money`,e>0n&&`text-good`,i),children:t(e)})}export{i as t};
