@@ -1,1 +1,0 @@
-function e(e){let t=e.reduce((e,t)=>e+t,0n);if(t<=0n)return e.map(()=>0);let n=e.map(e=>Number(e*100n/t)),r=e.map((e,n)=>({i:n,rest:e*100n%t})).toSorted((e,t)=>t.rest>e.rest?1:t.rest<e.rest?-1:e.i-t.i),i=100-n.reduce((e,t)=>e+t,0);for(let{i:e}of r)i-->0&&(n[e]+=1);return n}export{e as t};

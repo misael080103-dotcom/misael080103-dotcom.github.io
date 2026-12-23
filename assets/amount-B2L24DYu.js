@@ -1,0 +1,1 @@
+import{Hr as e,La as t,zi as n}from"./index-BtYrnOci.js";var r=t();function i({value:t,className:i}){return(0,r.jsx)(`span`,{className:e(`money`,t>0n&&`text-good`,i),children:n(t)})}export{i as t};
